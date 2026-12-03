@@ -1,0 +1,98 @@
+semantic tags:
+    ---->used to increase the search engine optimization to the website 
+    ----->semantic tags are used to build the structure of the web page
+    --->this tage are introduced in html 5 version
+    ---->semantic tags are like:
+               1.<header>
+               2.<footer>
+               3.<nav>
+               4.<main>
+               5.<section>
+               6.<aside>
+               7.<article>
+               8.<figure>
+               9.<details>
+               10.<strong>
+        
+
+CSS:
+-------------
+---->css stands for cascading style sheet used to update styling,colorings,layouts,animations and responsive web design to the web pages
+---->css are introduced i the year 1994 by the hakon wium lie
+---->latest version of css is css3
+        *  implementation/methods
+            1.inline css:
+                        ->applying the css by taking a style attribute in html element
+                        ->css selectors are not required
+                        -> inline is more priority comparre to internal and external css
+            ex:
+            2.internal css:
+                          ->applying the styling by taking style tag in head section
+                          ->if u want to apply internal styling css selectors are required  
+            3.external css:
+                          ->applying the styling by creating new.css file and link that one to html file by taking a link tag in head section 
+        css selectors:
+                    ->css selectors are used to target html elements 
+                    ->css selectors used in only in internal and external 
+                    ->types oof css selectors
+                               1.simple selector
+                                                -id selector(#)
+                                                -class selector(.)
+                                                -tag selector
+                                                -grouping selector(,)
+                                                -universal selector(*)
+
+                                2.combinator selector
+                                                -descendant(space)
+                                                -child(>)
+                                                -adjacent sibling(+)
+                                                -general sibling(~)
+                                3.pseudo class selectors
+                                                -structural --------------------1.first-child
+                                                                                2.last-child
+                                                                                3.last-of-type
+                                                                                4.nth-child()
+                                                -dynamic(anchor)----------------1.active
+                                                                                2.visited
+                                                                                3.focus
+                                                                                4.over
+                                4.pseudo elements selectors
+                                                           ->after
+                                                           ->first-letter
+                                                           ->first-line
+                                                           ->marker
+                                                           ->selection
+                                                           ->placeholder
+
+
+attribute selectors:
+                   ->[attr='value']
+                   ->[attr|='value']
+                   ->[attr*='value']
+                   ->[attr^='value']
+                   ->[attr~='value']
+
+text properties:
+                ->text colorings---------->color
+                                          ->color-shadow:x y alpha colorvalue;
+                                          ->background-image:url(),linear-gradient(),radial-gradient()
+                                          ->color:transparent
+                                          ->webkit-background-clip:text 
+                ->text alignments
+                           1.text-align:center,left,right,start,end,justify
+                           2.letter-spacing:px
+                           3.work-spacing:px
+                           4.line-height:num/px
+                           5.text-index:px
+                           6.text-direction:rtl,letter
+                           7.unicode-bidi:bidi-overflow
+                ->text transform
+                               1.text-transfer:uppercase,lowercase,capitalize
+                ->text decoration
+                               1.text-decoration-line :underline,overline,line-thought
+                               2.text-decoration-style :none,solid,double,doted,dashed,wavy
+                               3.text-decoration-thickness :px
+                               4.text-decoration-color:
+                               SHORT-HAND-FORM
+                ->text overflow
+                ->font properties

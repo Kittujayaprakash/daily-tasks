@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Course Information</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            box-sizing: border-box;
+            font-family: italic;
+        }
+
+        body {
+            background-color: #f2f5fa;
+            margin: 20px;
+        }
+
+        /* 2. Element Selector */
+        p {
+            color: #444;
+            font-size: 16px;
+        }
+
+        /* 3. ID Selector */
+        #main-heading {
+            color: navy;
+            text-align: center;
+            font-size: 35px;
+        }
+
+        /* 4. Class Selector */
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* 5. Grouping Selector */
+        h1, h2 {
+            font-family: Arial, sans-serif;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            color: darkblue;
+        }
+
+        /* 7. Child Selector */
+        div > p {
+            background-color: #e1e8ec;
+            padding: 8px;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            letter-spacing: 2px;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            background-color: #fff9c4;
+            border: 2px solid orange;
+        }
+
+        /* 11. Pseudo-class Selectors */
+
+        /* Hover */
+        button:hover {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Focus */
+        input:focus {
+            background-color: lightblue;
+            outline: 2px solid blue;
+        }
+
+        /* First Child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Last Child */
+        li:last-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Nth Child */
+        li:nth-child(2) {
+            background-color: lightyellow;
+        }
+
+        /* 12. Pseudo-elements */
+
+        /* First Letter */
+        .description::first-letter {
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* First Line */
+        .description::first-line {
+            color: blue;
+        }
+
+        /* Before */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After */
+        h2::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Common Section Styling */
+        .container {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: navy;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        /* Form Styling */
+        input, button {
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: navy;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Course Heading -->
+
+    <h1 id="main-heading">
+        Course Information Website
+    </h1>
+
+    <!-- Navigation Links -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#student">Student Details</a>
+        <a href="#registration">Registration</a>
+    </nav>
+
+
+    <!-- Course Description -->
+
+    <div class="container" id="home">
+
+        <h2>About Our Courses</h2>
+
+        <p class="description">
+            Our courses provide practical knowledge
+            and technical skills for students.
+            Students can learn different programming
+            languages and technologies.
+        </p>
+
+        <p>
+            Our training helps students improve
+            their technical knowledge.
+        </p>
+
+        <section>
+            <p>
+                We provide practical training
+                through real-world projects.
+            </p>
+        </section>
+
+        <p class="highlight">
+            Admission is open for all students.
+        </p>
+
+    </div>
+
+
+    <!-- Course List -->
+
+    <div class="container" id="courses">
+
+        <h2>Available Courses</h2>
+
+        <ul>
+            <li>HTML and CSS</li>
+            <li>Java Programming</li>
+            <li>Python Programming</li>
+            <li>JavaScript</li>
+            <li>Database Management</li>
+        </ul>
+
+    </div>
+
+
+    <!-- Student Details -->
+
+    <div class="container" id="student">
+
+        <h2>Student Details</h2>
+
+        <p>Name: Jayaprakash</p>
+
+        <p>Branch: Computer Science</p>
+
+        <p>College: Engineering College</p>
+
+        <p>Year: Final Year</p>
+
+    </div>
+
+
+    <!-- Registration Form -->
+
+    <div class="container" id="registration">
+
+        <h2>Student Registration Form</h2>
+
+        <form>
+
+            <label>Student Name:</label><br>
+
+            <input type="text"
+                   placeholder="Enter your name"><br>
+
+            <label>Email:</label><br>
+
+            <input type="email"
+                   placeholder="Enter your email"><br>
+
+            <label>Password:</label><br>
+
+            <input type="password"
+                   placeholder="Enter password"><br>
+
+            <label>Course:</label><br>
+
+            <select>
+                <option>HTML and CSS</option>
+                <option>Java Programming</option>
+                <option>Python Programming</option>
+                <option>JavaScript</option>
+            </select><br>
+
+            <button type="submit">
+                Register
+            </button>
+
+            <button type="reset">
+                Reset
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>Copyright © 2026 Course Information Website</p>
+
+    </footer>
+
+</body>
+</html>

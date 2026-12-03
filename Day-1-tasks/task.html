@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            font-family: 'Lucida calligraphy';
+        }
+
+        /* Element Selector */
+        body {
+            background-color: rgb(119, 164, 131);
+        }
+
+        h1 {
+            color: rgb(139, 0, 58);
+            text-align: center;
+        }
+
+        /* ID Selector */
+        #fullname {
+            background-color: rgb(31, 134, 194);
+        }
+
+        /* Class Selector */
+        .details {
+            margin: 5px;
+            padding: 3px;
+        }
+
+        /* Grouping Selector */
+        input, textarea {
+            background-color: rgb(172, 203, 188);
+            padding: 3px;
+            margin: 2px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 3px solid rgb(255, 0, 30);
+        }
+
+        /* Button Styling */
+        button {
+            background-color: rgb(198, 234, 126);
+            color:black;
+            padding: 15px 10px;
+            border: 2px;
+        }
+
+        button:hover {
+            background-color: rgb(192, 55, 87);
+        }
+
+        fieldset {
+            border: 2px solid rgb(47, 66, 164);
+            margin: 10px;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+<hr>
+
+<form action="#" method="post">
+
+<fieldset>
+<legend>Personal Information</legend>
+
+<label>Full Name:</label>
+<input type="text" id="fullname" class="details" required>
+<br><br>
+
+<label>Username:</label>
+<input type="text" class="details" required>
+<br><br>
+
+<label>Phone Number:</label>
+<input type="tel" required>
+<br><br>
+
+<label>Email:</label>
+<input type="email" required>
+<br><br>
+
+<label>Password:</label>
+<input type="password" required>
+<br><br>
+
+<label>Confirm Password:</label>
+<input type="password" required>
+<br><br>
+
+<label>Date of Birth:</label>
+<input type="date" required>
+<br><br>
+
+<label>Gender:</label>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+<br><br>
+
+<label>Address:</label>
+<br>
+<textarea rows="4" cols="40"></textarea>
+
+</fieldset>
+
+<fieldset>
+<legend>Educational Information</legend>
+
+<label>Qualification:</label>
+<select>
+<option>Select Qualification</option>
+<option>SSC</option>
+<option>Intermediate</option>
+<option>Diploma</option>
+<option>B.Tech</option>
+<option>Degree</option>
+</select>
+
+<br><br>
+
+<label>Course:</label>
+<select>
+<option>Select Course</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+</select>
+
+<br><br>
+
+<label>State:</label>
+<select>
+<option>Select State</option>
+<option>Andhra Pradesh</option>
+<option>Telangana</option>
+<option>Karnataka</option>
+<option>Tamil Nadu</option>
+<option>Kerala</option>
+</select>
+
+</fieldset>
+
+<fieldset>
+<legend>Technical Skills</legend>
+
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+<input type="checkbox"> Java
+<input type="checkbox"> Python
+<input type="checkbox"> C#
+
+</fieldset>
+
+<br>
+
+<input type="checkbox" required>
+I agree to the terms and conditions.
+
+<br><br>
+
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
