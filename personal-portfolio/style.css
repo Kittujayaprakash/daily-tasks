@@ -1,0 +1,275 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: lucida calligraphy;
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+
+body {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #0e1217;
+}
+
+/* Background Video */
+
+.back-vid {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Background Video Responsive */
+
+@media (max-aspect-ratio: 16/9) {
+    .back-vid {
+        width: auto;
+        height: 100%;
+    }
+}
+
+@media (min-aspect-ratio: 16/9) {
+    .back-vid {
+        width: 100%;
+        height: auto;
+    }
+}
+/* Main Section */
+
+.main-section {
+    width: 90%;
+    min-height: 90vh;
+    margin: 30px auto;
+    background-color: rgba(74, 208, 238, 0.25);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    box-shadow: 5px 5px 20px 1px #4acfee;
+    padding-bottom: 50px;
+}
+
+/* Navigation Bar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+}
+p {
+    font-family: Verdana, sans-serif;
+}
+
+nav h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    font-family: Arial, sans-serif ;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.2s;
+    padding: 0px 25px;
+    font-family: Arial, sans-serif;
+}
+
+nav a:hover,
+.active {
+    color: #4acfee;
+    text-decoration: underline;
+}
+
+/* Home Section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 70vh;
+    padding: 0 10%;
+    color: white;
+    justify-content: space-between;
+    scroll-margin-top: 20px;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #4acfee, #53f8c9, #6070fd, #5bbdff, #4acfee);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+    font-family: Georgia, serif;
+}
+
+/* Gradient Animation */
+
+@keyframes animate-gradient {
+    to {
+        background-position: 200%;
+    }
+}
+
+.hero p {
+    max-width: 450px;
+    margin-top: 7px;
+    margin-bottom: 20px;
+}
+
+/* Hero Icons */
+
+.hero-icons {
+    display: flex;
+}
+
+
+/* Social Media Icons */
+
+.ul-icons {
+    display: flex;
+    align-items: center;
+}
+
+.ul-icons li {
+    list-style: none;
+    margin-left: 10px;
+}
+
+.ul-icons a {
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid #4acfee;
+    border-radius: 60%;
+    font-size: 20px;
+    color: #4acfee;
+    text-decoration: none;
+    margin: 0 7px;
+    transition: 0.3s;
+}
+
+.ul-icons a:hover {
+    background: #4acfee;
+    color: #0e1217;
+    box-shadow: 0 0 10px #4acfee;
+}
+
+/* Profile Image */
+
+.hero-img {
+    width: 400px;
+    height: 400px;
+    background-color: transparent;
+    position: relative;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 0 10px #4eddfd;
+    transition: 0.5s;
+}
+
+.hero-img:hover {
+    box-shadow: 0 0 50px #4acfee;
+}
+
+.hero-img img {
+    position: absolute;
+    width: 85%;
+    mix-blend-mode: lighten;
+}
+
+/* Information Section */
+
+.info-sec {
+    display: flex;
+    padding: 0 10%;
+    justify-content: space-between;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    max-width: 120px;
+}
+
+.info-sec h1 {
+    font-size: 55px;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #4acfee, #53f8c9, #6070fd, #5bbdff, #4acfee);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+    margin-right: 10px;
+}
+
+.info-sec p {
+    color: white;
+    font-size: 20px;
+}
+
+/* About, Projects, Skills and Contact Sections */
+
+.details {
+    min-height: 70vh;
+    padding: 100px 10%;
+    color: white;
+    scroll-margin-top: 20px;
+}
+
+/* Section Headings */
+
+.details h1 {
+    color: #4acfee;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+/* Sub Headings */
+
+.details h2 {
+    color: #4acfee;
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Section Paragraphs */
+
+.details p {
+    color: white;
+    font-size: 22px;
+    line-height: 2;
+    max-width: 800px;
+    margin-bottom: 10px;
+}
+
+
