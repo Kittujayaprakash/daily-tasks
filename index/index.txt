@@ -221,3 +221,216 @@ css box model:
                                ->media pages are introduced in css 3 version
                                ->we can declared the media queries using "@media screen"
                                
+5-12-2026
+---------
+        javascript:
+                 ->javascript is a scripting language as well as programming language
+                 ->javascript is a dynamically typed 
+                 ->javascript will having only single callstack-multiple tasks at a time
+
+       uses:
+           ->using javascript we can build dynamic web applications
+           ->we can achieve DOM(document object model)
+           ->we can manipulate html and css
+           ->using js we can fetch data from server(api's)
+           ->we can send data to server
+
+       history
+       -------
+             ->javascript is developed by "brenden eich" inthe year 1995
+             ->mocha ->live script ->javascript ->netscape(browser company) ->ECMA(1996) ->new features ->rrelease new version in 1996(ESI)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             variables:
+             ----------
+                     ->variables are named memory location used to store data or values and can change N no.of times during execution
+                     opertaions on variables:
+                     -----------------------
+                                          1.variable declaration
+                                            ->defining or naming a variable is  called variable declaration
+                                            syntax:
+                                                  variable_keyword variable_name;
+
+                                                  ex:let role;
+
+                                          2.variable initialization
+                                             ->assigning/storing a values to the variable is called initialization
+                                             syntax:
+                                                   variable_name-literals
+
+                                                   ex:
+                                                     role="developer"
+
+                                                   ex:
+                                                      let phoneno="9876543210"
+
+                                          3.variable utilization
+                                            ->using/accessing/print a variable is called as utilization
+
+                                            ex:
+                                              console.log(role);
+                                              console.log(phoneno);
+                                          4.variable re-declaration
+
+                                          5.variable re-initialization
+
+               way to declare variables in js:
+              ------------------------------
+                    1.let
+                        ->let variables acts like a global scop we can access let variable with in  the block
+                        ->var variable is present in windows object
+                        ->declaration and initialization of let in same or different line possible
+                        ->let variable re-initialization is possible but not possible re-declaration
+                        ->we cannot hoist the let variables
+
+       hosting in js :
+                  ->utilization variable/functions before declaration
+
+                  2.var:
+                      ->let variables acts like a global scop we can access let variable with in  the block
+                        ->var variable is present in windows object
+                        ->declaration and initialization of let in same or different line possible
+                        ->var variable re-initialization is possible  re-declaration
+                        ->we cannot hoist the let variables
+
+                  3.const:
+                        ->const variables act like a block scop we access const variables within block
+                        ->const variables are final can not update values
+                        ->declaration and initialization of const in same position but different line is not possible
+                        ->const variable re-initialization and re-declaration not possible
+                        ->we cant host const variable
+
+       Datatypes:
+       ---------
+               ->Datatypes represents the what of data we are storing on variables
+
+               types:
+               -----
+                    1.primitive Datatypes
+                                1.number
+                                2.string
+                                3.boolean
+                                4.undefine
+                                5.null
+                                6.symbol
+                    2.non-primitive Datatypes
+                                1.arrays
+                                     ->arrays of the linear datastructures used to store collections of both homogenious and hetrogenious
+                                     -> in js we can declare arrays in 2 different ways
+                                     ->declaration:
+                                                1.literal way
+                                                2.using array constructor 
+                                   
+                Array Inbuilt Functions : 
+                                      1.push
+                                      2.pop
+                                      3.reverse         
+                                      4.Sort    
+
+7-12-26
+------            
+                                1.Map():
+                                ->map is a higher model inbuilt function present in arrays class
+                                ->used to mapping each and every element in given array
+                                ex:let array=[10,20,30]
+                                      arr.map 
+                                 2.filter():
+                                         ->filter is the higher order built function present in array class used to filter the array elements
+                                 3.reduce();
+                                         ->reduce is the higher order built function present in array class used to return single output
+
+                                2.functions:
+                                        ->functions are block of statements that will get excute when ever it is called 
+                                        note:
+                                         1.using functions we can achieve code reusability
+                                         2.also web increase the code readability
+                                javascript function types:
+                                -------------------------
+                                                       1.anonymous function---argumented parameters cant work
+                                                       2.normal/named functions
+                                                       3.functional expression 
+                                                       4.first class function 
+                                                       5.immediate invoking function[iif]/self celling
+                                                       6.arrow function[ES-6]-holisting cannot possible
+                                                                  ->arrow function is the ES6 features introduced 
+                                                       7.nested function:
+                                                               ->function having one or more is called as nested function
+                                                       8.higher order function:
+                                                                ->any function that will accept another function as a parameters
+                                                       9.callback function:
+                                                                ->any Functions which will pass a value to higher order function 
+                                                       10.generator function:
+                                3. objects :
+                                         ->objects are real time entites used to store data iin the form of key:value format 
+                                         syntax:
+                                               {
+                                                key1:value1,
+                                                key2:value2,
+                                                key3:value3,
+                                               }
+                                    object inbuilt functions:
+                                               1.object.keys()
+                                               2.object.values()
+                                               3.object.entries()
+                                               4.object.seal()
+                                               5.object.issealed()
+                                               6.object.freeze()
+                                               7.object.isfrozen()
+
+    json(javascript object notation):
+                              ->json is similar javascript object
+                              ->used with file extension ,in API's
+                              ->also used to store data in mongoes in docement formate(document aving json/bson data)
+                inbuilt function:
+                ----------------
+                            1.json.stringify()
+                            2.json.parse() ->string object to json data
+
+BOM(browser object model)
+------------------------
+        ->each and every browser contians predefine inbuilt BOM
+        ->BOM contians the inbuilt windows object
+
+windows object:
+--------------
+          ->windows object  is the predefine global inbuilt object
+          ->it contains lot of function and objects
+
+DOM(documnet object model)
+-------------------------
+                   ->dom is predefine inbuilt object present in windows
+                   ->using DOM we can manipulate html and css
+                   ->build dynamic pages using dom
+            types:
+                  1.DOM methods
+                  2.DOM selectors
+                  3.DOM events
+                       1.attribute way
+                       2.property ways
+                       3.using addeventlistener
+     

@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <style>
+
+        /* Body Styling */
+        body {
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Container Styling */
+        .container {
+            background-color: white;
+            width: 350px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Heading Styling */
+        h2 {
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        /* Input Styling */
+        input {
+            width: 90%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        /* Input Focus */
+        input:focus {
+            border-color: #6c63ff;
+            box-shadow: 0 0 5px #6c63ff;
+        }
+
+        /* Button Styling */
+        button {
+            width: 98%;
+            padding: 12px;
+            background-color: #6c63ff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Button Hover */
+        button:hover {
+            background-color: #4834d4;
+        }
+
+        /* Paragraph Styling */
+        p {
+            color: #555;
+            margin-top: 20px;
+        }
+
+        /* Link Styling */
+        a {
+            color: #6c63ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Login Page</h2>
+
+        <form id="loginForm">
+
+            <input type="email" id="loginEmail"
+            placeholder="Enter Email" required>
+            <br><br>
+
+            <input type="password" id="loginPassword"
+            placeholder="Enter Password" required>
+            <br><br>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p>New user?
+            <a href="register.html">Register</a>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

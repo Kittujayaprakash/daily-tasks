@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+
+    <style>
+
+        /* Body Styling */
+        body {
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Container Styling */
+        .container {
+            background-color: white;
+            width: 400px;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Main Heading */
+        h1 {
+            color: #333;
+            font-size: 28px;
+        }
+
+        /* Welcome User */
+        h2 {
+            color: #6c63ff;
+            margin-top: 20px;
+        }
+
+        /* Paragraph */
+        p {
+            color: green;
+            font-size: 18px;
+            margin: 25px 0;
+        }
+
+        /* Button Styling */
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #6c63ff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Button Hover */
+        button:hover {
+            background-color: #4834d4;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to Home Page!</h1>
+
+        <h2 id="welcomeUser"></h2>
+
+        <p>Login Successful!</p>
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
