@@ -430,7 +430,104 @@ DOM(documnet object model)
                   1.DOM methods
                   2.DOM selectors
                   3.DOM events
+                    click events,key events,mouse events,form events,play events.
+                     3 ways:
                        1.attribute way
                        2.property ways
                        3.using addeventlistener
      
+     8-12-26
+     -------
+
+     browser storage:
+     --------------
+                 1.localstorage(permanent storage)
+                   1.localstorage.setitem(key,value)
+                   2.localstorage.getitem(key)
+                   3.localstorage.removeitem(key)
+                   4.localstorage.clear()
+                2.sessionstorage()
+                   1.sessionstorage.setitem(key,value)
+                   2.sessionstorage.getitem(key)
+                   3.sessionstorage.removeitem(key)
+                   4.sessionstorage.clear()
+
+        promise
+        ------
+            ->promise is predefine inbuilt object in javascript used to handle inconsistent results 
+            ->so we handle the promises in 2 ways in javascript using async and await
+            -> using then and catch block
+        ->promises consists 3 stages/states 
+           1.pending state 
+           2.fulfill/resolve state 
+           3.reject state 
+        
+        error handling
+        -------------
+                   ->in javascript we can handle the error using the try and catch or try-catch finally block
+                   1.try
+                       ->try block is used to keep the errors 
+                       ->try will contians atleast one catch block-
+                       ->between try and catch blocks we cannot built any kind of statements
+                   2.catch:
+                         ->catch block used to address the errors
+                3.finally:
+                       ->the finally execute even though the error is occured or not occured  
+
+        import and export modules in js
+        ------------------------------
+                                 1.require("foldername/filename")=>common js
+                                 2.import {functionname/variablename} from "foldername/filename" ->model js
+                                 ex:
+                                   import {addition} from "funtion.js"
+                                 3.module.exports = {}
+                                 4.export default functionname/variablename -> module js
+
+
+
+        typescript
+        ---------
+               ->typescript is the statically typed object oriented programming language developed by microsoft
+               ->typescript having a compiler we cannot run browsers/node
+               ->so to compile typescript code using the command "tsc filename.ts"
+               ->when we compile the typescript .js extendable file is generator and to run that command "node filename.js"   
+
+
+        datatypes:
+        ---------
+               1.number
+               2.string
+               3.object
+               4.boolean
+               5.interfacetype
+               6.arrays
+               7.classtypes
+               8.null
+               9.unknow
+               10.undefine
+               11.union
+               12.intersection
+        ->so undefined null values                               
+
+        class
+        -----
+            ->classes are blueprint or template used to create object
+            ->class contains three members 
+                 1.datamembers/variables
+                 2.functional members/methods
+                 3.constructor
+
+         1.datamembers/variables:
+                   ->data members are named memory locations used to store data 
+                   ->syntax:
+                          variable:datatype=values;
+        2.functional members/methods:
+                   ->block os statements which get execute when ever it is called 
+                      1.static methods
+                      2.non-static methods
+
+        3.constructor:
+                  ->constructor is spacial member of the used to initialize keyword
+                  ->constructor will get execute autmatically when we create object
+                  ->constructor is always non-static 
+                  ->in js/ts we will declare constructor using "constructor()"keyword

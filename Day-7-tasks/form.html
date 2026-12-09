@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>employee details</title>
+    <style>
+        h1{
+            text-align: center;
+            margin:30px;
+            color: blue;
+        }
+        #searchitems {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    padding: 5px;
+    border-radius: 20px;
+    border: 1px solid black;
+    text-align: center;
+}
+ol {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 10px;
+    list-style-type: none;
+    gap: 20px;
+}
+
+ol li {
+    background-color: yellow;
+    padding: 15px 40px;
+    text-align: center;
+    border-radius: 8px;
+}
+    </style>
+</head>
+
+<body>
+    <h1>PROGRAMMING SKILLS</h1>
+    <input type="text" id="searchitems"placeholder="search programming skill"
+    onkeyup="searchtable()">
+
+    <ol id="skilllist">
+        <li>java </li>
+        <li>pyython</li>
+        <li>c++</li>
+        <li>react</li>
+        <li>script</li>
+    </ol>
+    <script>
+        
+function searchtable() {
+
+    let input = document.getElementById("searchitems").value.toLowerCase();
+
+    let items = document.querySelectorAll("#skilllist li");
+
+    items.forEach(function(item) {
+
+        if (item.innerText.toLowerCase().includes(input)) {
+            item.style.display = "";
+        }
+        else {
+            item.style.display = "none";
+        }
+
+    });
+
+}
+
+    </script>
+</body>
+</html>
