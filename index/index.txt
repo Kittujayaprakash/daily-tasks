@@ -600,4 +600,87 @@ polymorphism:
        runtime polymorphism:
                      ->method declaration will get binded to its definition during runtime based on object creation
                      ->runtime polymorphism is also called as dynamic binding
-                     
+
+        compile time polymorphism:
+                         ->method declaration will get binded  to its definition during compile time based on arguments passing while calling time
+                         ->compile polymorphism is also called static binding 
+
+        abstract method:
+        ---------------
+              ->any methods having only method declaration without method bode is called abstract methods
+              ->in class contains abstract methods without implementation we need to declare that method as with "abstract" keyword
+              ->abstract methods are always non-static
+        abstract class
+        --------------
+             ->any class contains abstract methods that class need to declare with "abstract" keyword 
+                   or
+              ->any class contains abstract methods that class is called as a abstract class
+
+              abstract class contains:
+                1.abstract methods
+                2.normal method(concrete methods)
+                3.data members/variables
+                4.constructor
+
+        abstraction:
+        -----------
+              ->hiding the complexity of the system and exposing inlt functional requirements to the end user
+              ->declare all functional requirements in interface 
+              ->inherit all interface properties in subclass and do overriding 
+              ->then create instance of implementation class and access all properties
+
+        accress specifiers:
+        ------------------
+                 1.public -> we can access pubic members within the class,outside the class and outside the module
+                 2.private -> we can acess private members inside within the class 
+                 3.proteted ->we can access protected members within the class,outside the class and outside the module
+                 with IS-a relationship
+
+        encapsulation:
+        --------------
+                  ->wappering up of data members and functional memebers into a single point
+                  ->using encapsulation we can achieve security 
+                  ->declaring data members as a private restrict direct access and provide indirect access using geters and seters 
+
+        generics:
+        ---------
+              ->generics allow us to create reusable components,function,class that work with different data types while maintaining type safe
+              without generics:
+              -----------------
+                     ->function addition(a:number,b:string,c:boolean):number{
+                        return numbervalue;
+                     }
+                     addition(10)
+
+              with generics:
+              -------------
+                      ->function addition<T>(a:T):number{
+                        log(a);
+                        return numbervalue;
+                      }
+                      addition<string>("hello")
+                      addition<number>(50)
+
+        namespace in typescript:
+        -----------------------
+            ->namespace is used to organize related variables,functions ,classes, interfaces into a single logical grouping
+            ->it helps to avoid the naming conflicts and marks code  more organized and reusable
+            ->using "namespace" keyword we can declare 
+            ex:college management appilication 
+               1.students
+               2.teachers
+               3.subjects...etc namespace
+
+        modules:
+        -------
+             ->module in typescript is a file that contains related variables ,functions,classes or interfaces
+             ->we can share data from one file to another file 
+                1.import ->using import we can import data from another file
+                2.export ->used to export data to another file
+
+        steps:
+        ------
+            1.create folder open in cmd and enter "npm init -y"
+            2.install typescript using command "npm install typescript --save-dev"
+            3.initialize typescript "npx tsc --init" 
+            4.compile "npx tsc"
