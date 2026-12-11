@@ -1,1 +1,1 @@
-"Daily practice tasks for learning HTML, CSS, and web development"
+"Daily practice tasks for learning HTML, CSS,.js,typescript and web development"
