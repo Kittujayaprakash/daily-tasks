@@ -1,4 +1,4 @@
-namespace collegemanagementsystem {
+namespace CollegeManagementSystem {
     interface studenttype {
         name: string;
         age: number;
@@ -40,6 +40,7 @@ namespace collegemanagementsystem {
         console.log("...welcome to wit....");
     }
 }
-let std1=new collegemanagementsystem.students({name:"kittu",age:21,branch:"cse",email:"kittu@gmail.com",})
+let std1=new CollegeManagementSystem.students({name:"kittu",age:21,branch:"cse",email:"kittu@gmail.com",})
 console.log(std1.getstudentdetails());
-let te1=new collegemanagementsystem.teachers({name:"thiru",age:21,})
+let te1=new CollegeManagementSystem.teachers({name:"thiru",age:21,email:"kittu@gmail.com",salary:2000})
+console.log(te1.getteacherdetails());

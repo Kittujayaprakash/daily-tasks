@@ -1,6 +1,6 @@
 "use strict";
-var collegemanagementsystem;
-(function (collegemanagementsystem) {
+var CollegeManagementSystem;
+(function (CollegeManagementSystem) {
     class students {
         studentdetails;
         constructor(studentdetails) {
@@ -10,7 +10,7 @@ var collegemanagementsystem;
             return this.studentdetails;
         }
     }
-    collegemanagementsystem.students = students;
+    CollegeManagementSystem.students = students;
     class teachers {
         teacherdetails;
         constructor(teacherdetails) {
@@ -20,9 +20,13 @@ var collegemanagementsystem;
             return this.teacherdetails;
         }
     }
-    collegemanagementsystem.teachers = teachers;
+    CollegeManagementSystem.teachers = teachers;
     function collegedetails() {
         console.log("...welcome to wit....");
     }
-    collegemanagementsystem.collegedetails = collegedetails;
-})(collegemanagementsystem || (collegemanagementsystem = {}));
+    CollegeManagementSystem.collegedetails = collegedetails;
+})(CollegeManagementSystem || (CollegeManagementSystem = {}));
+let std1 = new CollegeManagementSystem.students({ name: "kittu", age: 21, branch: "cse", email: "kittu@gmail.com", });
+console.log(std1.getstudentdetails());
+let te1 = new CollegeManagementSystem.teachers({ name: "thiru", age: 21, email: "kittu@gmail.com", salary: 2000 });
+console.log(te1.getteacherdetails());

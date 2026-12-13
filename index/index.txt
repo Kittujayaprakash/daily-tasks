@@ -684,3 +684,16 @@ polymorphism:
             2.install typescript using command "npm install typescript --save-dev"
             3.initialize typescript "npx tsc --init" 
             4.compile "npx tsc"
+
+        tsconfig.json :
+        -------------
+
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "skipDefaultLibCheck": true,
+    "target": "es2020",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "verbatimModuleSyntax": false,
+    
