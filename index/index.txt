@@ -697,3 +697,516 @@ polymorphism:
     "moduleResolution": "NodeNext",
     "verbatimModuleSyntax": false,
     
+Decorators : 
+------------
+    ->Decorators are the special function is used to add extra functionalities or modify behavior of the class or methods or Properties without changing its origin code 
+    ->Decorators called automatically if the file.js execute ,its not depending on object creation 
+    ->Decorators are indented with symbol "  @ "
+
+    ->Real-time Applications : 
+        1. logging user activities 
+        2. checking user authentication
+        3. validating data 
+        4. defining routes/ components in angular
+
+    Types: 
+        1. class Decorators: 
+            -> A class Decorators is used to modify or provide additional information about the class
+
+        Syntax: 
+            function functionName(){
+
+            }
+
+            @functionName
+            class ClassName{
+
+            }
+
+        2. Method Decorators: 
+            ->A method Decorator add functionality to a class method 
+        Syntax: 
+            function functionName(){
+
+            }
+
+            
+            class ClassName{
+
+                @functionName
+                methodName(){
+
+                }
+
+            }
+    3. property Decorator: 
+        ->property decorator is used to observe or add metadata to a class property
+        Syntax: 
+
+            function functionName(){
+
+            }
+
+            class ClassName{
+                @functionName
+                variableName:<dataType>
+
+                methodName(){
+
+                }
+            }
+
+    4.Decorator factory:
+         ->is a fucntion that returns  a decorator 
+         ->th allows us to pass paramneters to decorator
+
+         syntax:
+            function fucntionname(parameters....){
+
+            }
+            @functionname(values.....)
+            class classname{ 
+            }
+
+    js math functions
+    -----------------
+        1.math.sqtr()
+        2.math.random()
+        3.math.cbrt()
+        4.math.floor()
+        5.math.ceil()
+        6.math.round()
+        7.math.pow()
+        8.math.max()
+        9.math.min()
+        10.math.abs()
+    js date functions:
+    ------------------
+       ->data is predefined inbuilt object class
+    js time functions:
+    -----------------
+       1.setinterval()
+         ->setintterval is the higher order function that will execute inifinite times for every set of interval time
+         syntax:
+            setinterval(function,time)
+
+       2.settimeout()
+          ->setinterval is the higher order function that will execute once after some delay of time
+          syntax:
+            settimeout(fucntion,delay)
+
+    string inbuilt functions:
+    ------------------------
+      1.tostring()
+      2.charat()
+      3.splice()
+      4.substring()
+      5.concat()
+      6.replace()
+      7.replaceall()
+      8.spilt()
+      9.index0f()
+      10.lastindexof()
+
+
+angular
+-------
+  ->angular js open source typescript frmaework used to design web appilications
+  ->it is build by in the year 2009,but it released in the year 2010
+  ->angular js will support components based 
+  ->we will maintain the packages with the help of npm command
+
+angular javascript
+------------------
+-->for angular js ew are using the javascript for varient
+-->it follows MVC architecture             
+-->it supports 2way data binding
+-->it supports static and dynamic binding      
+-->angular js was introduced in 2010              
+  angular
+  -------
+  -> for angular we are using typescript programming language
+  ->it follow component based architecture 
+  ->angular in 2016
+  
+----->latest version angular22
+
+
+why we need angular js
+----------------------
+   ->develop dynamic and interactive uI's
+   ->using angular we will supports to create ui components
+   ->we can build large scale interprenuer appilicaations using angular
+   ->itf we want ot communicate client to serever thrugh rest apis 
+   ->to build single page appilications we required angular 
+   ->improve code maintainability with typescript
+   ->support reactive programming
+
+builtin features
+---------------
+ ->routing and client-side nabvigation
+ ->from handling and built-in validation
+ ->http communication
+ ->dependency injection
+ ->state management via signals
+
+ angular js
+
+ when user changing dynamic enterire will not refresg instead od reloadibg extire page
+
+
+
+
+
+
+
+
+
+
+
+ angular project folder section:
+ -------------------------------
+     ->
+
+
+components in angular
+   ->component are the smallest ui blocks
+   ->component are reusable nature
+   ->in angular we will declare class component using @component decorator 
+   ->@component decorator is the parameterized 
+        @component({
+            imports:[],
+            exports:[],
+            selector:"",
+            styleurl:"",
+            templateurl:"",
+            style:{},
+            template:"",
+            standalone:boolean 
+        })
+    ->in angular using CLI we can generate component 
+         "ng generate component componentname"
+                       or
+         "ng g c componentname"
+    ->components consists 
+           .ts 
+           .html
+           .css
+           .specification.ts
+
+15-12-26
+========
+           angular execution flow:
+           -----------------------
+           ngserve->index.html->main.ts->app.ts->app.html+app.css->browser
+
+
+component linking and reuse:
+----------------------------
+        ->generate required components and import another component .ts file 
+        ->and link all impoerted classes in "imports" in @component decorator 
+        ->take selector value in generated component.ts file and use that in required component .html file
+
+login component:
+---------------
+    login.ts
+
+    @component({
+        imports:[],
+        selector:"app-login",
+        styleurl:"./login.css",
+        templateurl:"./login.html"
+    })   
+
+    export class login{
+
+    }
+login.html:
+  <h1>welcome to login</h1>
+
+login.css:
+   h1{
+    color:red,
+    text-align:center,
+    font-style:italic
+   }
+
+app-component
+-------------
+     app.ts  
+       
+       import {login}from "./login/login"
+       @component({
+        imports:[login],
+        selector:"app-component",
+        styleurl:"./app.css",
+        templateurl:"./app.html"
+       })
+       export class app{
+
+       }
+       
+app.html:
+  <h1> this is app component</h1>
+  <app-login></app-login>
+
+routers in angular:
+-------------------
+    ->routers is a mechanism is angular used to navigate from one component to another component without reading a page
+    ->in will support unbuilt routers 
+    ->it provides the "@angular/router" package to implement routing in single page appilication (SPA)
+
+url:
+   
+   https://www.google.com/user/421
+
+   https-protocol
+   www.google-subdomain
+   .com-domain
+   /user-path
+   421-parameters
+
+    https://www.google.com/users?city='bengalore'&&age=25
+
+    city and age -query parameters
+
+important routing concepts
+--------------------------
+  1.routes             ->collection of route configuration
+  2.router             ->service used for programming navigation 
+  3.routerlink         ->navigate b/w routes using html
+  4.routeroutlet       ->display the matched component 
+  5.activatedroute     ->access route parameters and query parameters
+  6.routerlinkactive   ->applies css classes to active links
+  7.provideroutr()     ->configures roting in standalone appilication
+  8.routermodule       ->configures routing in ngmodule-based applications
+
+
+types of routes in angular:
+---------------------------
+    1.basic/static routing
+       ->navigating to a component based on router path 
+    2.parameterized/dynamic routing
+       ->used to pass dynamic values through the url path
+       ex:
+         get products details based on productID
+
+        route declaration syntax:
+           {path:"product/:ID",component-componentclassname}
+        url:
+           http://localhost:4200/product/1
+   3. query parameter routing
+        ->query parameter routings are using filtering data based on query values in URL 
+
+        Ex: 
+            get product Details based on min and max prices  
+
+        route declaration Syntax: 
+        -------------------------
+            {path:"path/:id", [queryParams]={}    component=ComponentClassName}
+
+
+        Ex:    
+            {path:"product", component=Product}
+
+            <a routerLink="/product" [queryParams]={ 
+                minPrice=1000,
+                maxPrice=20000,
+                category="electronic devices"
+            }  ></a>
+
+
+16-12-2026
+===========        
+    4. redirected routing 
+        ->automatically redirects the user from one route to another route 
+
+        Ex: app.route.ts
+        export const routes: Routes = [
+            { path: "", redirectTo: "login", pathMatch: 'full' },
+            { path: "login", component: Login }
+            ]
+        Note: pathMatch: 'full' ensures that the redirect occurs only when the entire path matches th empty path 
+
+
+    5. wild card routing
+        ->used to handle invalid or undefined URL's path 
+        Ex: app.route.ts
+
+            {path:"**", component:NotFound }
+
+
+    6. protected routing
+        ->protected routes are used to restrict access to specific pages based on authentication , authorization or condition 
+
+        ->In Angular protected routes are implemented using Route Guards 
+
+        ->In Angular to generate guard using CLI 
+                ng g guard guardName 
+            Ex: 
+                ng g guard guards/user-auth
+
+
+                ng g c components/not-found 
+                ng g c components/unauthorized
+
+        Types of Route Guards : 
+        -----------------------
+            1. CanActivate          ->controls access to a route 
+            2. CanActivateChild     ->Controls access to child routes 
+            3. CanDeactivate        ->Controls whether a user can leave a route 
+            4. CanMatch             ->Controls whether a route can be matched
+            5. CanLoad              ->Controls Lazy loading of modules 
+
+
+    7. nested routing
+        ->Used to display child Components inside a parent component 
+        ->Ex: 
+
+            Profile -> settings , privacy and Security , theme 
+            http://localhost:4200/profile/settings 
+            http://localhost:4200/profile/privacy
+            http://localhost:4200/profile/theme
+
+        Ex: 
+            Product->edit , delete , update 
+            http://localhost:4200/product/edit 
+            http://localhost:4200/product/delete
+            http://localhost:4200/product/update 
+
+
+        Syntax: 
+            app.route.ts 
+                {
+                    path:"profile",
+                    children:[
+                            {path:"settings", component:Settings}
+                            {path:"privacy", component:Privacy}
+                            {path:"themes", component:Themes}
+                    ]
+                    component:Profile
+                }
+
+Directives : 
+------------
+    ->Directives is a spacial class in Angular that is used to change the Appearance , behavior or Structure of the HTML DOM Elements 
+
+    ->Angular uses the "@Directive()" decorator to define custom directives 
+
+    ->Directives are allows developers to extend HTML functionality by adding , removing HTML Elements or adding,removing stylings 
+
+    Types Directives:
+    -----------------
+        1. Component Directives : 
+                ->Component is a spacial type of Directive that contains its own template (.html) , stylings (.css) and Business login (.ts)
+
+            Ex 1 : 
+                import {Component} from "@angular/core" 
+                @Component({
+                    selector:"app-home",
+                    template:"<h1>  THIS IS HOME PAGE </h1>",
+                    stylings:"{h1:{color:'red',backgroundColor:'green'}}"
+                })
+                export class Home{
+
+                }
+
+            Ex 2 :
+                home.html 
+                        <div>HELLO {{name}}</div>
+
+                home.css 
+                        div{color:red}
+
+                home.ts 
+                import {Component} from "@angular/core" 
+                @Component({
+                    selector:"app-home",
+                    templateUrl:"./home.html",
+                    stylesUrl:"./home.css"
+                })
+                export class Home{
+                        name="Rajesh"
+                }
+
+    2. Structural Directives : 
+        ->Structural directives are used to add , remove or repeat elements in the DOM dynamically
+
+       1. traditional structure directives 
+            ->generally traditional Structural directives are indicated "*"
+            i. *ngIf 
+            ii. *ngFor 
+            iii. *ngSwitch  -> *ngCase , ngDefault
+
+        2. Modern Structural directives 
+            ->This modern Structural directives are introduced in Angular 17+ 
+            i. @if()
+            ii. @else
+            iii. @for() 
+            iv. @switch 
+            v. @case 
+            vi. @default 
+           
+
+        3.attribute directives:
+           1.[ngstyle]
+               syntax:
+                     [ngstyle]="'{property':'value'}"
+            2. [ngClass]
+            syntax: 
+                    [ngClass]="{className:boolean}"
+            Ex:     
+                    fileName.css
+                        .passStylings{
+                            color:green;
+                            background-color:#009900
+                        } 
+
+                    [ngClass]="{passStylings:true}"
+                    [ngClass]="{passStylings:marks>50}"
+
+different b/w ngClass and ngStyle: 
+---------------------------------
+    ngStyle                         ngClass
+
+->uses CSS properties and          -> use CSS Class names
+    values
+->suitable for dynamic CSS values  ->suitable for reusable stylings 
+->[ngStyle]="stylings"             -> [ngClass]="classes"
+->Attribute directives             ->Attribute directives  
+
+Custom directives : 
+-------------------
+    1. @Directive()         ->defines a custom directive
+    2. selector             ->Identifies where the directive is applied
+    3. ElementRef           ->provides access to the host DOM element 
+    4. Render2              ->provides methods to manipulate DOM element 
+    5. @HostLister()        ->Listens to host element events 
+    6. @HostBinding()       ->Binds values to host element properties
+
+
+    ->In Angular to generate directive use CLI command 
+                "ng g d directiveName"
+
+
+Pipes: 
+------
+    ->Pipes are used to convert data from one format to another format without changing original  Data 
+
+    Types Pipes: 
+    -----------
+        1. CurrencyPipe 
+        2. UppercasePipe 
+        3. LowercasePipe 
+        4. SlicePipe 
+        5. DatePipe 
+        6. JSONPipe 
+        7. PercentagePipe 
+        8. NumberPipe 
+        9. TitleCasePipe
+
+    ->In Angular pipe are indicated with "|" 
+
+    
+
+      

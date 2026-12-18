@@ -1,6 +1,7 @@
 import { logclass } from "../decorators/logclass";
 import { logmethod } from "../decorators/logmethod";
 import { required,validaterequired } from "../decorators/required";
+import { admindashboard, Userdashboard } from "../decorators/rolebasedaccess";
 export type employeestatus="active"|"inactive";
 export interface employeedetails{
     employeeid:number;
@@ -51,7 +52,7 @@ export default class employee{
         validaterequired(this);
 
     }
-    @logmethod
+   @logmethod
      displayDetails(): void {
 
         console.log("Employee ID:", this.employeeid);
@@ -64,7 +65,7 @@ export default class employee{
         console.log("Phone:", this.phone ?? "Not Provided");
 
     }
-    @logmethod
+   @logmethod
     updateSalary(newSalary: number): void {
 
         if (newSalary <= 0) {
@@ -76,7 +77,7 @@ export default class employee{
         console.log("Salary Updated Successfully");
 
     }
-
-
-
 }
+
+
+

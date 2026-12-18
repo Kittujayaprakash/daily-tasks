@@ -1,0 +1,96 @@
+
+<h1 class="text-center fw-bold fst-italic my-4 text-primary">
+  Course List
+</h1>
+
+<div class="container p-5">
+
+  <table class="table table-bordered table-hover shadow">
+
+    <thead>
+      <tr>
+        <th class="bg-primary text-light border border-danger text-center">id</th>
+        <th class="bg-primary text-light border border-danger text-center">name</th>
+        <th class="bg-primary text-light border border-danger text-center">duration</th>
+        <th class="bg-primary text-light border border-danger text-center">startdate</th>
+        <th class="bg-primary text-light border border-danger text-center">enddate</th>
+        <th class="bg-primary text-light border border-danger text-center">description</th>
+        <th class="bg-primary text-light border border-danger text-center">fees</th>
+        <th class="bg-primary text-light border border-danger text-center">action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      @for(course of allcourses; track course.id) {
+
+        <tr [ngSwitch]="
+          course.fees < 20000 ? 1 :
+          course.fees <= 25000 ? 2 : 3
+        ">
+
+
+          <ng-container *ngSwitchCase="1">
+
+            <td class="bg-success text-white border border-black text-center">{{course.id}}</td>
+            <td class="bg-success text-white border border-black text-center">{{course.name}}</td>
+            <td class="bg-success text-white border border-black text-center">{{course.duration}}</td>
+            <td class="bg-success text-white border border-black text-center">{{course.startdate}}</td>
+            <td class="bg-success text-white border border-black text-center">{{course.enddate}}</td>
+            <td class="bg-success text-white border border-black text-center">{{course.description}}</td>
+            <td class="bg-success text-white border border-black text-center">{{course.fees}}</td>
+
+            <td class="bg-success border border-black text-center">
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm mx-2">Delete</button>
+            </td>
+
+          </ng-container>
+
+
+
+          <ng-container *ngSwitchCase="2">
+
+            <td class="bg-warning text-dark border border-black text-center">{{course.id}}</td>
+            <td class="bg-warning text-dark border border-black text-center">{{course.name}}</td>
+            <td class="bg-warning text-dark border border-black text-center">{{course.duration}}</td>
+            <td class="bg-warning text-dark border border-black text-center">{{course.startdate}}</td>
+            <td class="bg-warning text-dark border border-black text-center">{{course.enddate}}</td>
+            <td class="bg-warning text-dark border border-black text-center">{{course.description}}</td>
+            <td class="bg-warning text-dark border border-black text-center">{{course.fees}}</td>
+
+            <td class="bg-warning border border-black text-center">
+              <button class="btn btn-dark btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm mx-2">Delete</button>
+            </td>
+
+          </ng-container>
+
+
+
+          <ng-container *ngSwitchCase="3">
+
+            <td class="bg-danger text-white border border-black text-center">{{course.id}}</td>
+            <td class="bg-danger text-white border border-black text-center">{{course.name}}</td>
+            <td class="bg-danger text-white border border-black text-center">{{course.duration}}</td>
+            <td class="bg-danger text-white border border-black text-center">{{course.startdate}}</td>
+            <td class="bg-danger text-white border border-black text-center">{{course.enddate}}</td>
+            <td class="bg-danger text-white border border-black text-center">{{course.description}}</td>
+            <td class="bg-danger text-white border border-black text-center">{{course.fees}}</td>
+
+            <td class="bg-danger border border-black text-center">
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-dark btn-sm mx-2">Delete</button>
+            </td>
+
+          </ng-container>
+
+        </tr>
+
+      }
+
+    </tbody>
+
+  </table>
+
+</div>

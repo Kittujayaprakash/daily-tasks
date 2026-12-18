@@ -1,0 +1,12 @@
+
+table {
+  font-size: 14px;
+}
+
+th {
+  white-space: nowrap;
+}
+
+.card {
+  border-radius: 10px;
+}

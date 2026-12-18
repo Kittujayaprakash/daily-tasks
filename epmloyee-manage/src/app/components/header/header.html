@@ -1,0 +1,55 @@
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+
+  <a class="navbar-brand fw-bold" routerLink="/">
+    Employee Management
+  </a>
+
+  <div class="ms-auto d-flex align-items-center gap-3">
+
+    <!-- Admin Navigation -->
+
+    <a
+      *ngIf="authService.getRole() === 'ADMIN'"
+      routerLink="/admin/dashboard"
+      class="nav-link text-white">
+      Admin Dashboard
+    </a>
+
+    <a
+      *ngIf="authService.getRole() === 'ADMIN'"
+      routerLink="/admin/employees"
+      class="nav-link text-white">
+      Employees
+    </a>
+
+    <!-- Employee Navigation -->
+
+    <a
+      *ngIf="authService.getRole() === 'EMPLOYEE'"
+      routerLink="/employee/dashboard"
+      class="nav-link text-white">
+      Employee Dashboard
+    </a>
+
+    <!-- Login Button -->
+
+    <a
+      *ngIf="!authService.isLoggedIn()"
+      routerLink="/login"
+      class="btn btn-success">
+      Login
+    </a>
+
+    <!-- Logout Button -->
+
+    <button
+      *ngIf="authService.isLoggedIn()"
+      class="btn btn-danger"
+      (click)="logout()">
+      Logout
+    </button>
+
+  </div>
+
+</nav>

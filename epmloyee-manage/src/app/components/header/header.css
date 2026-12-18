@@ -1,0 +1,12 @@
+
+.navbar {
+  min-height: 65px;
+}
+
+.nav-link {
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}

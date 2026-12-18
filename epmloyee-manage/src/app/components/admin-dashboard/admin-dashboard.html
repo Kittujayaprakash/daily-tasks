@@ -1,0 +1,47 @@
+
+<div class="container mt-4">
+
+  <!-- Welcome Message -->
+
+  <div class="alert alert-primary">
+
+    <h2>
+      Welcome Admin,
+      {{ authService.getUser()?.name }}
+    </h2>
+
+    <p class="mb-0">
+      Manage your employees from this dashboard.
+    </p>
+
+  </div>
+
+  <!-- Total Employees -->
+
+  <div class="row mb-4">
+
+    <div class="col-md-4">
+
+      <div class="card bg-success text-white shadow">
+
+        <div class="card-body text-center">
+
+          <h5>Total Employees</h5>
+
+          <h1>{{ totalEmployees }}</h1>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Employee List -->
+
+  <h3 class="mb-3">Employee Management</h3>
+
+  <app-employee-list></app-employee-list>
+
+</div>

@@ -1,0 +1,136 @@
+
+<div class="container mt-4">
+
+  <!-- Welcome Message -->
+
+  <div class="alert alert-primary">
+
+    <h2>
+      Welcome Employee,
+      {{ authService.getUser()?.name }}
+    </h2>
+
+    <p class="mb-0">
+      Welcome to your employee dashboard.
+    </p>
+
+  </div>
+
+  <!-- Employee Profile -->
+
+  <div class="card shadow mb-4">
+
+    <div class="card-header bg-dark text-white">
+
+      <h5 class="mb-0">My Profile</h5>
+
+    </div>
+
+    <div class="card-body">
+
+      <p>
+        <strong>Name:</strong>
+        {{ authService.getUser()?.name }}
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        {{ authService.getUser()?.email }}
+      </p>
+
+      <p>
+        <strong>Role:</strong>
+        {{ authService.getUser()?.role }}
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- Assigned Tasks -->
+
+  <div class="card shadow">
+
+    <div class="card-header bg-primary text-white">
+
+      <h5 class="mb-0">My Assigned Tasks</h5>
+
+    </div>
+
+    <div class="card-body">
+
+      <table class="table table-bordered table-hover text-center">
+
+        <thead class="table-light">
+
+          <tr>
+            <th>Task ID</th>
+            <th>Task Name</th>
+            <th>Status</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <!-- ngFor -->
+
+          <tr *ngFor="let task of tasks">
+
+            <td>{{ task.id }}</td>
+
+            <td>{{ task.title }}</td>
+
+            <td>
+
+              <!-- ngSwitch -->
+
+              <ng-container [ngSwitch]="task.status">
+
+                <span
+                  *ngSwitchCase="'Pending'"
+                  class="badge bg-warning text-dark">
+
+                  Pending
+
+                </span>
+
+                <span
+                  *ngSwitchCase="'In Progress'"
+                  class="badge bg-primary">
+
+                  In Progress
+
+                </span>
+
+                <span
+                  *ngSwitchCase="'Completed'"
+                  class="badge bg-success">
+
+                  Completed
+
+                </span>
+
+                <span
+                  *ngSwitchDefault
+                  class="badge bg-secondary">
+
+                  Unknown
+
+                </span>
+
+              </ng-container>
+
+            </td>
+
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+</div>
